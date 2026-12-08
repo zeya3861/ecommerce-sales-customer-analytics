@@ -1,0 +1,17 @@
+
+# Protect database credentials
+python/db_connection.py
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.venv/
+
+# Editor settings
+.vscode/
+
+# Temporary files
+*.log

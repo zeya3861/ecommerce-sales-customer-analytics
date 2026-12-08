@@ -1,0 +1,101 @@
+product_name,category,total_quantity,total_sales
+Dumbbells,Sports,418.0,31264406.14
+Shirt,Clothing,402.0,30028801.02
+Vacuum Cleaner,Home Appliances,398.0,28858235.74
+Novel,Books,440.0,28529300.8
+Perfume,Beauty,447.0,28373633.43
+Microwave,Home Appliances,388.0,28017037.68
+Football,Sports,384.0,27443942.4
+Jacket,Clothing,388.0,27177285.4
+Face Wash,Beauty,438.0,27124245.0
+Fan,Home Appliances,371.0,27095799.5
+Perfume,Beauty,408.0,25794204.72
+Smartwatch,Electronics,382.0,25478200.52
+Perfume,Beauty,418.0,25132534.24
+Laptop,Electronics,421.0,24600179.33
+Vacuum Cleaner,Home Appliances,362.0,23875615.88
+Data Analytics,Books,416.0,23575198.4
+Moisturizer,Beauty,408.0,23512970.64
+Smartphone,Electronics,464.0,23387562.72
+Python Guide,Books,380.0,22796431.8
+Data Analytics,Books,348.0,22230842.04
+Yoga Mat,Sports,395.0,21771562.6
+Football,Sports,359.0,21385012.52
+Dumbbells,Sports,299.0,21280413.05
+Fan,Home Appliances,436.0,21271040.44
+Fan,Home Appliances,343.0,21243056.73
+Data Analytics,Books,354.0,20297032.5
+Vacuum Cleaner,Home Appliances,361.0,20143496.76
+Sunscreen,Beauty,432.0,20059544.16
+Yoga Mat,Sports,394.0,19268242.98
+Sunscreen,Beauty,357.0,18997201.65
+Moisturizer,Beauty,409.0,18803100.15
+SQL Handbook,Books,382.0,18222129.62
+Perfume,Beauty,348.0,18134088.6
+Perfume,Beauty,405.0,18067131.0
+Novel,Books,314.0,17985442.72
+Yoga Mat,Sports,382.0,17644774.82
+Novel,Books,392.0,17598448.0
+Fan,Home Appliances,362.0,17387562.28
+Yoga Mat,Sports,339.0,17002233.12
+Perfume,Beauty,349.0,16826794.19
+Cricket Bat,Sports,401.0,16577075.34
+Dumbbells,Sports,412.0,16282882.72
+Moisturizer,Beauty,387.0,15867398.61
+Python Guide,Books,416.0,15721459.52
+Novel,Books,402.0,15696335.22
+Face Wash,Beauty,345.0,15683941.5
+Smartphone,Electronics,373.0,14529677.88
+Fan,Home Appliances,372.0,14351146.2
+Moisturizer,Beauty,356.0,14169914.28
+Shirt,Clothing,363.0,14130450.18
+Shirt,Clothing,370.0,13991072.7
+Fan,Home Appliances,398.0,13390610.5
+Shirt,Clothing,338.0,12710601.54
+Vacuum Cleaner,Home Appliances,359.0,12543366.66
+Python Guide,Books,426.0,12395867.28
+Python Guide,Books,400.0,12065164.0
+Moisturizer,Beauty,433.0,11827888.62
+Python Guide,Books,349.0,11816281.46
+Smartphone,Electronics,357.0,11578520.31
+Perfume,Beauty,315.0,11075847.3
+Vacuum Cleaner,Home Appliances,394.0,10904706.48
+Smartwatch,Electronics,370.0,10402405.7
+Data Analytics,Books,359.0,10352443.51
+Mixer,Home Appliances,374.0,10170713.08
+Jeans,Clothing,405.0,10016123.85
+Football,Sports,379.0,9885028.73
+Smartphone,Electronics,412.0,9613711.0
+Dumbbells,Sports,410.0,9203413.5
+SQL Handbook,Books,372.0,8771938.56
+Mixer,Home Appliances,432.0,8729056.8
+Dumbbells,Sports,386.0,8327278.36
+Yoga Mat,Sports,358.0,8278821.6
+Python Guide,Books,340.0,8183524.6
+Face Wash,Beauty,374.0,7397779.84
+Novel,Books,363.0,6721347.93
+Jeans,Clothing,369.0,6607719.9
+Novel,Books,365.0,5930914.2
+Perfume,Beauty,417.0,5151751.44
+SQL Handbook,Books,418.0,5147373.22
+Sunscreen,Beauty,384.0,4863052.8
+Yoga Mat,Sports,326.0,4694002.28
+Jeans,Clothing,360.0,4681792.8
+Smartwatch,Electronics,355.0,4655423.85
+Smartphone,Electronics,380.0,4568960.4
+Smartphone,Electronics,436.0,4555964.56
+Perfume,Beauty,427.0,4082914.22
+Moisturizer,Beauty,412.0,3822136.36
+Yoga Mat,Sports,353.0,3458891.68
+Face Wash,Beauty,352.0,3457748.8
+Mixer,Home Appliances,346.0,3312455.22
+Microwave,Home Appliances,325.0,3046030.0
+Novel,Books,297.0,2964190.68
+Mixer,Home Appliances,425.0,2947273.0
+Jeans,Clothing,395.0,2939040.95
+Dumbbells,Sports,385.0,2349585.7
+Python Guide,Books,371.0,2295833.33
+Jacket,Clothing,385.0,1477891.8
+Smartphone,Electronics,390.0,1403840.1
+Shirt,Clothing,399.0,1117998.0
+T-Shirt,Clothing,364.0,777991.76
